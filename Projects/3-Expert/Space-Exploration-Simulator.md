@@ -28,7 +28,7 @@ A realistic space exploration simulator that combines orbital mechanics, spacecr
 
 ## Example Projects
 - [Kerbal Space Program](https://www.kerbalspaceprogram.com/)
-- [SpaceEngine](http://spaceengine.org/)
+- [SpaceEngine](https://spaceengine.org/)
 - [Universe Sandbox](https://universesandbox.com/)
 
 ## Technologies to Consider

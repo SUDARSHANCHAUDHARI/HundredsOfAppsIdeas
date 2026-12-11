@@ -23,7 +23,7 @@ A real-time collaborative whiteboard application that enables teams to brainstor
 ## Useful Links
 - [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 - [WebRTC for Real-time](https://webrtc.org/)
-- [Fabric.js for Canvas](http://fabricjs.com/)
+- [Fabric.js for Canvas](https://fabricjs.com/)
 - [Socket.io for Collaboration](https://socket.io/)
 
 ## Example Projects
