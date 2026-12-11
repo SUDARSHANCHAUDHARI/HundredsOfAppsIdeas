@@ -28,7 +28,7 @@ A comprehensive materials science platform that simulates material properties, p
 
 ## Example Projects
 - [Materials Project](https://materialsproject.org/)
-- [AFLOW](http://aflow.org/)
+- [AFLOW](https://aflow.org/)
 - [OQMD](http://oqmd.org/)
 
 ## Technologies to Consider
